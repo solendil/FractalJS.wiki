@@ -12,4 +12,4 @@ The `#` is the start of hash; `B` is the code for this hash format; `&` separate
 * **ct** : gradient type  
 * **co** : gradient offset (0..100)
 * **cd** : gradient density (0.05..20)
-* **va**, **vb**, **vc**, **vd** : matrix parameters of the viewport matrix (optional)
+* **va**, **vb**, **vc**, **vd** : parameters of the viewport matrix (optional)
