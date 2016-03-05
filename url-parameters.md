@@ -1,5 +1,3 @@
-# URL parameters
-
 Example : `http://solendil.github.io/fractaljs/#Bt_0&x_-0.7&y_0&w_2.5&i_50&fs_1&ct_0&co_100&cd_50`
 
 The `#` is the start of hash; `B` is the code for this hash format; `&` separates arguments; `_` replaces the = sign. Arguments are:
