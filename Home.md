@@ -2,6 +2,6 @@
 
 Only random snippets of documentation for the moment...
 
-* [[Keyboard shortcuts|keyboard-shortcuts]]
 * [[URL parameters|url-parameters]]
+* [[User interactions on canvas|keyboard-shortcuts]]
 
