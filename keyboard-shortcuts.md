@@ -14,7 +14,4 @@
 * `H` + `↑` `↓`: sHear the viewport on Y axis by 0.1 (+ `shift` to shear by 0.01)
 * `V`: reset the viewport to default values
 
-_#### Touchscreen (not supported for the moment)_
 
-_* swipe : pan the image_
-_* pinch : de/zoom the image_
